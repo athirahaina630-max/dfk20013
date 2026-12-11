@@ -1,27 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="ms">
 <head>
-<title>Portfolio DFK20013</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Info JTMK — Kit Alatan</title>
+  <!-- Step 3: paste the Bootstrap CSS link here -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Step 5: paste the Bootstrap Icons link here -->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
-<body class="p-5">
-<h2>Portfolio DFK20013 Web Design Technology</h2>
-<p>Nama: WAN AINA ATHIRAH · Kelas: LA1A - 10DIT26F1129</p>
-<hr>
-<a href="LA1A/index.html" class="d-block py-2">LA1A - How a Web Page Works: HTML, CSS & JavaScript</a>
-<a href="LA1B/index.html" class="d-block py-2">LA1B - Your Toolkit: VS Code, Live Server, XAMPP & Bootstrap</a>
-<a href="LA1C/index.html" class="d-block py-2">LA1C - See the Difference: Plain HTML vs Bootstrap</a>
-<a href="LA2A/index.html" class="d-block py-2">LA2A - Start Your Website: Page Frame, Navbar & Seven Pages</a>
-<a href="LA2B/index.html" class="d-block py-2">LA2B - CSS: External, Internal & Inline + Selectors</a>
-<a href="LA2C/index.html" class="d-block py-2">LA2C - Bootstrap Grid: Responsive Home Page</a>
-<a href="LA2D/index.html" class="d-block py-2">LA2D - Bootstrap Components: Academic Page</a>
-<a href="LA2E/index.html" class="d-block py-2">LA2E - Responsive Classes & Device Testing</a>
-<a href="LA3A/index.html" class="d-block py-2">LA3A - JavaScript Basics: Student Tools</a>
-<a href="LA3B/index.html" class="d-block py-2">LA3B - Interactive Bootstrap: Gallery Page</a>
-<a href="LA3C/index.html" class="d-block py-2">LA3C - Form Validation: Register Interest Page</a>
-<a href="LA4A/index.html" class="d-block py-2">LA4A - jQuery: Filters on the Academic & Gallery Pages</a>
-<a href="LA4B/index.html" class="d-block py-2">LA4B - Page Transitions, Dialogs & Tap-to-Call</a>
-<a href="LA4C/index.html" class="d-block py-2">LA4C - Phone Features: SMS, Email, WhatsApp & Video</a>
-<a href="LA4D/index.html" class="d-block py-2">LA4D - Mobile UI: Theme Switch, Status Badge & Media Page</a>
+<body>
+  <div class="container py-4">
+    <h1 class="text-primary">Info JTMK</h1>
+    <p class="lead">Halaman ujian kit alatan: VS Code, Live Server, XAMPP dan Bootstrap.</p>
+
+    <h2>Butang</h2>
+    <button type="button" class="btn btn-primary">Daftar Minat</button>
+    <button type="button" class="btn btn-outline-secondary">Lihat Program</button>
+
+    <h2 class="mt-4">Jadual ringkas</h2>
+    <table class="table table-striped">
+      <thead>
+        <tr><th>Trek</th><th>Contoh kerjaya</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Rangkaian</td><td>Juruteknik rangkaian</td></tr>
+        <tr><td>Perisian</td><td>Pembangun web</td></tr>
+        <tr><td>Perisian</td><td>Pembangun aplikasi mudah alih</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Senarai alatan</h2>
+    <ul class="list-group">
+      <li class="list-group-item">VS Code</li>
+      <li class="list-group-item">Live Server</li>
+      <li class="list-group-item">XAMPP</li>
+      <li class="list-group-item">Bootstrap</li>
+    </ul>
+
+    <h2 class="mt-4">Butang yang perlukan JavaScript</h2>
+    <button type="button" class="btn btn-success" data-bs-toggle="collapse" data-bs-target="#infoLanjut">Tunjuk / sorok info</button>
+    <div class="collapse mt-2" id="infoLanjut">
+      <div class="alert alert-info mb-0">Kotak ini dibuka dan ditutup oleh JavaScript Bootstrap.</div>
+    </div>
+
+    <!-- Step 5: paste the icons here -->
+     <h2 class="mt-4">Ikon</h2>
+<p class="fs-4">
+  <i class="bi bi-code-slash text-primary"></i> VS Code
+  <i class="bi bi-lightning-charge text-warning ms-3"></i> Live Server
+  <i class="bi bi-server text-danger ms-3"></i> XAMPP
+  <i class="bi bi-bootstrap-fill ms-3" style="color: #7952b3;"></i> Bootstrap
+</p>
+  </div>
+
+  <!-- Step 4: paste the Bootstrap JS bundle here -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
